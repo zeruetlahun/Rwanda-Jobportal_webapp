@@ -48,7 +48,7 @@ const Home = () => {
           <Col>
             <h2>Why Choose Our Job Portal?</h2>
             <p className="lead text-muted">
-              We provide the best platform for job seekers and employers to connect.
+              We provide the best platform for job seekers and employers to connect with Job seekers
             </p>
           </Col>
         </Row>
